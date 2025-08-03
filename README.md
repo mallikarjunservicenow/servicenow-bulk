@@ -110,6 +110,7 @@ Make sure the project is on your computer and all its Python dependencies are in
 
 -   **`uv venv`** (This creates a local, isolated Python environment)
 -   **`uv pip install httpx "mcp[cli]"`** (This installs the necessary libraries)
+-  **`powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`**
 
 ### Step 2: Configure Claude Desktop
 You need to tell Claude Desktop how to find and run the exporter. This involves editing a single configuration file.
